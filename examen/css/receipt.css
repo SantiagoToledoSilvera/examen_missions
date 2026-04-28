@@ -1,0 +1,147 @@
+* {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    margin: 0;
+    height: 100%;
+}
+
+:root {
+    --text-1: white;
+    --text-2: rgba(255, 255, 255, 0.6);
+    --glass: rgba(255, 255, 255, 0.08);
+    --radius-xl: 20px;
+    --accent: #5d00ff23;
+    --highlight: #8cffd1;
+}
+
+body {
+    font-family: sans-serif;
+    color: var(--text-1);
+    background: linear-gradient(to bottom, #112825 1%, #171230, #2f1637);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.topbar {
+    width: 100%;
+    padding: 16px;
+    position: relative;
+    text-align: center;
+}
+
+.back {
+    position: absolute;
+    left: 16px;
+    text-decoration: none;
+    color: var(--text-1);
+    font-size: 20px;
+}
+
+.topbar h1 {
+    margin: 0;
+    font-size: 18px;
+}
+
+.container {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    padding: 16px;
+    flex: 1;
+    overflow-y: auto;
+}
+
+.card {
+    width: 90%;
+    max-width: 400px;
+    background: var(--glass);
+    backdrop-filter: blur(12px);
+    border-radius: var(--radius-xl);
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.price {
+    text-align: center;
+    font-size: 32px;
+    margin: 0;
+}
+
+.subtitle {
+    text-align: center;
+    margin: 0;
+    color: var(--text-2);
+}
+
+.date {
+    text-align: center;
+    font-size: 14px;
+    color: var(--text-2);
+}
+
+.section {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.route {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+}
+
+.route div {
+    display: flex;
+    flex-direction: column;
+}
+
+.arrow {
+    font-size: 20px;
+}
+
+.row {
+    display: flex;
+    justify-content: space-between;
+    font-size: 14px;
+    color: var(--text-2);
+}
+
+.row.total {
+    color: var(--text-1);
+    font-weight: bold;
+}
+
+.badge {
+    background: var(--accent);
+    padding: 4px 10px;
+    border-radius: 999px;
+}
+
+.actions {
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    padding: 12px;
+    background: rgba(0, 0, 0, 0.3);
+    backdrop-filter: blur(10px);
+}
+
+.actions div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+.actions div:hover {
+    color: var(--text-1);
+}

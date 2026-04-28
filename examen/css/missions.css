@@ -1,0 +1,131 @@
+:root {
+    --text-1: white;
+    --text-2: grey;
+    --radius-xl: 20px;
+    --glass: rgba(255, 255, 255, 0.1);
+    --fz-lg: 18px;
+    --fz-xl: 24px;
+    --accent: #5d00ff23;
+    --completed: rgba(0, 255, 0, 0.1);
+    --failed: rgba(255, 0, 0, 0.1);
+}
+
+html, body {
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(to bottom, #112825 1%, #171230, #2f1637);
+}
+
+body  {
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    animation: fadeInUp 1s ease-out 0.3s forwards
+}
+
+.barra {
+    width: 90%;
+    padding: 16px 20px;
+    display: flex;
+    gap: 10px;
+    color: var(--text-1);
+    justify-content: start;
+}
+
+.usuario {
+    margin: 0;
+    padding: 0;
+    color: var(--text-1);
+}
+
+.foto {
+    left: 0;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+}
+
+.titulo {
+    display: flex;
+    color: var(--text-1);
+    font-size: 40px;
+    justify-content: center;
+}
+
+img {
+    height: 60px;
+    width: auto;
+}
+
+.completed {
+    width: 95%;
+    border: none;
+    height: auto;
+    padding: 12px;
+    margin: 5px;
+    background: var(--completed);
+    border-radius: var(--radius-xl);
+}
+
+.failed {
+    width: 95%;
+    border: none;
+    height: auto;
+    padding: 12px;
+    margin: 5px;
+    background: var(--failed);
+    border-radius: var(--radius-xl);
+}
+
+.completed img {
+    height: 5vw;
+}
+
+.failed img {
+    height: 5vw;
+}
+
+div a {
+    color: var(--text-1);
+    font-size: 25px;
+    text-decoration: none;
+}
+
+span {
+    margin-left: 90px;
+    color: var(--text-2);
+}
+
+.completed:hover {
+    background: var(--accent);
+    border: none;
+    cursor: pointer;
+}
+
+.failed:hover {
+    background: var(--accent);
+    border: none;
+    cursor: pointer;
+}
+
+.actions {
+    width: 95%;
+    display: flex;
+    justify-content: space-around;
+    padding: 12px;
+    background: rgba(0, 0, 0, 0.3);
+    backdrop-filter: blur(10px);
+}
+
+.actions div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+.actions div:hover {
+    color: var(--text-1);
+}
